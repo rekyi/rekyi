@@ -51,12 +51,12 @@
 
 | Date | Activity | Repository |
 | :-- | :-- | :-- |
-| Dec 6 | Starred | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
-| Dec 6 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 6 | Opened pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 5 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 5 | Opened pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 5 | Pushed | [Join](https://github.com/rekyi/Join) |
+| Dec 7 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 7 | Opened pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 7 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 7 | Opened pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 7 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 7 | Opened pull request | [Join](https://github.com/rekyi/Join) |
 
 <!-- ACTIVITY:END -->
 
