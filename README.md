@@ -51,12 +51,12 @@
 
 | Date | Activity | Repository |
 | :-- | :-- | :-- |
-| Dec 7 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 7 | Opened pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 7 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 7 | Opened pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 7 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 7 | Opened pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 8 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 8 | Opened pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 8 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 8 | Opened pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 8 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 8 | Opened pull request | [Join](https://github.com/rekyi/Join) |
 
 <!-- ACTIVITY:END -->
 
