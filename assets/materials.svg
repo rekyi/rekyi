@@ -26,20 +26,20 @@
 <rect class="light" width="960" height="300" fill="url(#spot)"/>
 </g>
 <text class="caps" x="40" y="44">SHARE OF CODE · PUBLIC REPOS</text>
-<text class="caps" x="920" y="44" text-anchor="end">UPDATED 16 DEC 2026</text>
+<text class="caps" x="920" y="44" text-anchor="end">UPDATED 17 DEC 2026</text>
 <g class="float" style="animation-delay:-0s"><circle class="seed" style="animation-delay:0.30s" cx="116.6" cy="124" r="40.00" fill="rgb(255,200,87)" filter="url(#glow)"/></g>
 <g class="reveal" style="animation-delay:0.30s"><text class="name" x="116.6" y="196" text-anchor="middle">JAVASCRIPT</text>
 <text class="percent" x="116.6" y="222" text-anchor="middle">35%</text></g>
-<g class="float" style="animation-delay:-1.3s"><circle class="seed" style="animation-delay:0.42s" cx="237.7" cy="124" r="29.92" fill="rgb(237,125,108)" filter="url(#glow)"/></g>
+<g class="float" style="animation-delay:-1.3s"><circle class="seed" style="animation-delay:0.42s" cx="237.7" cy="124" r="30.56" fill="rgb(238,129,106)" filter="url(#glow)"/></g>
 <g class="reveal" style="animation-delay:0.42s"><text class="name" x="237.7" y="196" text-anchor="middle">HTML</text>
 <text class="percent" x="237.7" y="222" text-anchor="middle">18%</text></g>
-<g class="float" style="animation-delay:-2.6s"><circle class="seed" style="animation-delay:0.54s" cx="358.9" cy="124" r="27.86" fill="rgb(233,109,112)" filter="url(#glow)"/></g>
+<g class="float" style="animation-delay:-2.6s"><circle class="seed" style="animation-delay:0.54s" cx="358.9" cy="124" r="28.23" fill="rgb(234,112,111)" filter="url(#glow)"/></g>
 <g class="reveal" style="animation-delay:0.54s"><text class="name" x="358.9" y="196" text-anchor="middle">TYPESCRIPT</text>
 <text class="percent" x="358.9" y="222" text-anchor="middle">15%</text></g>
 <g class="float" style="animation-delay:-3.9000000000000004s"><circle class="seed" style="animation-delay:0.66s" cx="480.0" cy="124" r="26.90" fill="rgb(232,102,114)" filter="url(#glow)"/></g>
 <g class="reveal" style="animation-delay:0.66s"><text class="name" x="480.0" y="196" text-anchor="middle">LUA</text>
 <text class="percent" x="480.0" y="222" text-anchor="middle">14%</text></g>
-<g class="float" style="animation-delay:-5.2s"><circle class="seed" style="animation-delay:0.78s" cx="601.1" cy="124" r="24.24" fill="rgb(227,82,119)" filter="url(#glow)"/></g>
+<g class="float" style="animation-delay:-5.2s"><circle class="seed" style="animation-delay:0.78s" cx="601.1" cy="124" r="24.48" fill="rgb(228,84,119)" filter="url(#glow)"/></g>
 <g class="reveal" style="animation-delay:0.78s"><text class="name" x="601.1" y="196" text-anchor="middle">SCSS</text>
 <text class="percent" x="601.1" y="222" text-anchor="middle">11%</text></g>
 <g class="float" style="animation-delay:-6.5s"><circle class="seed" style="animation-delay:0.90s" cx="722.3" cy="124" r="20.69" fill="rgb(210,71,132)" filter="url(#glow)"/></g>
