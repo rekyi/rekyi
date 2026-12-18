@@ -53,10 +53,8 @@
 | :-- | :-- | :-- |
 | Dec 17 | Merged pull request | [Join](https://github.com/rekyi/Join) |
 | Dec 17 | Opened pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 17 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 17 | Opened pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 17 | Merged pull request | [Join](https://github.com/rekyi/Join) |
-| Dec 17 | Opened pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 17 | Pushed ×7 | [Join](https://github.com/rekyi/Join) |
+| Dec 16 | Pushed | [Join](https://github.com/rekyi/Join) |
 
 <!-- ACTIVITY:END -->
 
