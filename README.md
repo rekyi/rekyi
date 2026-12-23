@@ -51,6 +51,8 @@
 
 | Date | Activity | Repository |
 | :-- | :-- | :-- |
+| Dec 22 | Merged pull request | [Join](https://github.com/rekyi/Join) |
+| Dec 22 | Opened pull request | [Join](https://github.com/rekyi/Join) |
 | Dec 17 | Pushed ×11 | [Join](https://github.com/rekyi/Join) |
 
 <!-- ACTIVITY:END -->
